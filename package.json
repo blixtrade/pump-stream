@@ -1,0 +1,47 @@
+{
+  "name": "pump-stream",
+  "version": "1.0.0",
+  "description": "Live pump.fun launches and trades from Solana logs: new token listener and trade stream over one WebSocket. No API key, zero dependencies. By Blix.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "bin": {
+    "pump-stream": "bin/cli.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "pump.fun",
+    "pumpfun",
+    "solana",
+    "memecoin",
+    "new-token-listener",
+    "sniper-bot",
+    "trade-stream",
+    "websocket",
+    "logsSubscribe",
+    "trading-bot",
+    "crypto",
+    "blix"
+  ],
+  "author": "Blix (https://blixvip.com)",
+  "license": "MIT",
+  "homepage": "https://blixvip.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blixvip/pump-stream.git"
+  },
+  "bugs": {
+    "url": "https://github.com/blixvip/pump-stream/issues"
+  }
+}

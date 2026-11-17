@@ -151,6 +151,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Questions go in the [Discord](https://di
 
 - Website: **https://blixvip.com**
 - This project's page: https://blixvip.github.io/pump-stream/
+- Guide: [How to detect new pump.fun tokens in real time (and stream every trade)](https://blixvip.github.io/pump-stream/detect-new-pump-fun-tokens-in-real-time.html)
 - Public API: https://blixvip.com/api &nbsp;·&nbsp; MCP server for AI agents: https://blixvip.com/mcp
 - More open source from the same team: https://github.com/blixvip
 - Questions, ideas, or help with this library: **[discord.gg/grokbot](https://discord.gg/grokbot)**

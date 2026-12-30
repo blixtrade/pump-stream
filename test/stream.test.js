@@ -107,3 +107,31 @@ test("a dropped or silent socket is replaced; stop() ends it", async () => {
   assert.equal(all.length, n);
   assert.throws(() => streamPump({ WebSocket: Fake }), /onLaunch, onTrade/);
 });
+
+test("random bytes and partially valid event frames decode safely (seed 7319)", () => {
+  let seed = 7319;
+  const byte = () => (seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) >>> 24;
+  const launch = createEvent(), trade = tradeEvent();
+  const seen = new Set();
+  for (let i = 0; i < 4000; i++) {
+    const bytes = Buffer.from(Array.from({ length: byte() }, byte));
+    // Retain enough of the header to exercise both decoders, including string lengths.
+    if (i % 4 === 1) trade.copy(bytes, 0, 0, 8);
+    if (i % 4 === 2) launch.copy(bytes, 0, 0, 8);
+    if (i % 4 === 3) launch.copy(bytes, 0, 0, launch.length - 3 * 32 - 40);
+    const event = decodeEvent(bytes);
+    if (event === null) continue;
+    seen.add(event.type);
+    assert.match(event.mint, /^[1-9A-HJ-NP-Za-km-z]{32,44}$/);
+    if (event.type === "launch") {
+      assert.equal(typeof event.name, "string");
+      assert.equal(typeof event.creator, "string");
+    } else {
+      assert.equal(event.type, "trade");
+      assert.ok(["buy", "sell"].includes(event.side));
+      assert.ok(Number.isFinite(event.tokens));
+      assert.ok(event.progressPct === null || (event.progressPct >= 0 && event.progressPct <= 100));
+    }
+  }
+  assert.deepEqual(seen, new Set(["trade", "launch"]));
+});

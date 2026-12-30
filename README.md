@@ -2,6 +2,7 @@
 
 **Every pump.fun launch and trade, live, straight from Solana.** A new token listener and a trade stream over one WebSocket: new coins with name, ticker, mint and creator; buys and sells with size, trader and the market cap after. No API key, no indexer, zero dependencies.
 
+[![Tests](https://github.com/blixtrade/pump-stream/actions/workflows/test.yml/badge.svg)](https://github.com/blixtrade/pump-stream/actions/workflows/test.yml)
 ![dependencies: 0](https://img.shields.io/badge/dependencies-0-brightgreen)
 ![node: 22+](https://img.shields.io/badge/node-22%2B-blue)
 [![license: MIT](https://img.shields.io/badge/license-MIT-black)](LICENSE)

@@ -1,6 +1,6 @@
 {
   "name": "pump-stream",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Live pump.fun launches and trades from Solana logs: new token listener and trade stream over one WebSocket. No API key, zero dependencies. By Blix.",
   "type": "module",
   "main": "src/index.js",

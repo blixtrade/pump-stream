@@ -161,6 +161,11 @@ Prefer GitLab? The same code is mirrored at [gitlab.com/blix_vip/pump-stream](ht
 
 pump-stream is not affiliated with pump.fun.
 
+
+## 🔌 Hosted API & Data Feeds
+
+Building a trading bot, dashboard, or AI agent? **[memecoinapi.com](https://memecoinapi.com/?utm_source=github&utm_medium=readme&utm_campaign=pump-stream)** provides 88+ hosted endpoints for Solana, pump.fun, and multi-chain token data (metadata, rug checks, holders, bundles, wallet PnL, trending, live WebSocket & MCP). **[Get an API key →](https://memecoinapi.com/keys?utm_source=github&utm_medium=readme&utm_campaign=pump-stream)**
+
 ## License
 
 MIT
